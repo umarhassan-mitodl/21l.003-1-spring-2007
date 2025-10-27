@@ -1,0 +1,48 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Literature",
+      "Fiction"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Criticism"
+    ]
+  ],
+  "legacy_uid": "746fe478-50f5-f955-4050-668bcad7c5d2",
+  "instructors": {
+    "content": [
+      "4fbe6790-b04c-ca21-2ce4-732693820517"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "cf6a8b4a-5f04-174d-2ea2-3ef64fa4881b",
+    "website": "21l-003-1-reading-fiction-dysfunctional-families-spring-2007"
+  },
+  "course_title": "Reading Fiction: Dysfunctional Families",
+  "course_description": "This course explores the form, content, and historical context of various works of fiction specifically through the thematic lens of \"dysfunctional families.\" We will focus primarily on questions pertaining to the structure, language, story, and characters of these fictional works.\n",
+  "department_numbers": [
+    "21L"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "21L.003-1",
+  "course_image_thumbnail": {
+    "content": "f50a2e1b-0e87-fdce-7bfd-461e659c7d7d",
+    "website": "21l-003-1-reading-fiction-dysfunctional-families-spring-2007"
+  },
+  "learning_resource_types": [
+    "Written Assignments"
+  ],
+  "site_uid": "f9fa869b-19f1-4993-ad27-d0524723a43f",
+  "site_short_id": "21l.003-1-spring-2007",
+  "site_url_path": "courses/21l-003-1-reading-fiction-dysfunctional-families-spring-2007",
+  "title": "Course Metadata"
+}
